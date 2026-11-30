@@ -114,7 +114,7 @@ export const t = {
       or: 'o', prefer: 'Prefereixes reservar directament?',
     },
     footer: { hours: 'Horari', closed: 'Tancat', follow: 'Segueix-nos', rights: 'Tots els drets reservats.', tagline: 'Fisioteràpia esportiva · Pilates · Massatge terapèutic' },
-    legal: { title: 'Avisos legals', subtitle: 'Avís legal, política de privacitat i política de cookies de FISIOYMES READEP S.L.P. Textos facilitats en castellà per l’assessoria del centre i publicats de manera literal.', notice: 'Avís legal', privacy: 'Política de privacitat', cookies: 'Política de cookies', panel: 'Panell de cookies' },
+    legal: { title: 'Avisos legals', subtitle: 'Avís legal, política de privacitat i política de cookies de FISIOYMES READEP S.L.P. Textos facilitats en castellà per l’assessoria del centre i publicats de manera literal.', notice: 'Avís legal', privacy: 'Política de privacitat', cookies: 'Política de cookies', booking: 'Termes de reserva', panel: 'Panell de cookies' },
     days: ['Dilluns','Dimarts','Dimecres','Dijous','Divendres','Dissabte','Diumenge'],
     pages: {
       treatments: { title: 'Els nostres tractaments', subtitle: 'Teràpia manual i tecnologia avançada per reduir al màxim els temps de recuperació.' },
@@ -136,7 +136,7 @@ export const t = {
           ],
         },
       },
-      booking: { title: 'Reservar cita', text: 'Reserva la teva cita online en menys d’un minut, quan et vagi bé.', fallback: 'Si no veus el sistema de reserva, obre’l aquí', phoneAlt: 'o truca’ns al' },
+      booking: { title: 'Reservar cita', text: 'Reserva la teva cita online en menys d’un minut, quan et vagi bé.', fallback: 'Si no veus el sistema de reserva, obre’l aquí', phoneAlt: 'o truca’ns al', termsPre: 'En reservar, acceptes els', termsLink: 'termes i condicions de reserva online' },
       classes: {
         title: 'Classes dirigides',
         subtitle: 'Entrena en grups reduïts i sempre supervisat per fisioterapeutes. Adaptem cada sessió al teu nivell perquè progressis de manera segura.',
@@ -231,7 +231,7 @@ export const t = {
       or: 'o', prefer: '¿Prefieres reservar directamente?',
     },
     footer: { hours: 'Horario', closed: 'Cerrado', follow: 'Síguenos', rights: 'Todos los derechos reservados.', tagline: 'Fisioterapia deportiva · Pilates · Masaje terapéutico' },
-    legal: { title: 'Avisos legales', subtitle: 'Aviso legal, política de privacidad y política de cookies de FISIOYMES READEP S.L.P., según los textos facilitados por la asesoría del centro.', notice: 'Aviso legal', privacy: 'Política de privacidad', cookies: 'Política de cookies', panel: 'Panel de cookies' },
+    legal: { title: 'Avisos legales', subtitle: 'Aviso legal, política de privacidad y política de cookies de FISIOYMES READEP S.L.P., según los textos facilitados por la asesoría del centro.', notice: 'Aviso legal', privacy: 'Política de privacidad', cookies: 'Política de cookies', booking: 'Términos de reserva', panel: 'Panel de cookies' },
     days: ['Lunes','Martes','Miércoles','Jueves','Viernes','Sábado','Domingo'],
     pages: {
       treatments: { title: 'Nuestros tratamientos', subtitle: 'Terapia manual y tecnología avanzada para reducir al máximo los tiempos de recuperación.' },
@@ -253,7 +253,7 @@ export const t = {
           ],
         },
       },
-      booking: { title: 'Reservar cita', text: 'Reserva tu cita online en menos de un minuto, cuando mejor te vaya.', fallback: 'Si no ves el sistema de reserva, ábrelo aquí', phoneAlt: 'o llámanos al' },
+      booking: { title: 'Reservar cita', text: 'Reserva tu cita online en menos de un minuto, cuando mejor te vaya.', fallback: 'Si no ves el sistema de reserva, ábrelo aquí', phoneAlt: 'o llámanos al', termsPre: 'Al reservar, aceptas los', termsLink: 'términos y condiciones de reserva online' },
       classes: {
         title: 'Clases dirigidas',
         subtitle: 'Entrena en grupos reducidos y siempre supervisado por fisioterapeutas. Adaptamos cada sesión a tu nivel para que progreses de forma segura.',

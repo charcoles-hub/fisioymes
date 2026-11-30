@@ -1,10 +1,11 @@
 ---
 import { site } from '../data/site';
-import { t, calliTitle, type Lang } from '../data/content';
+import { routes, t, calliTitle, type Lang } from '../data/content';
 interface Props { lang: Lang; }
 const { lang } = Astro.props;
 const L = t[lang];
 const url = site.bookingUrl;
+const termsHref = routes[lang].legal + '#terminos-reserva';
 const base = import.meta.env.BASE_URL;
 ---
 <section class="booking-section">
@@ -21,6 +22,7 @@ const base = import.meta.env.BASE_URL;
         <a href={url} target="_blank" rel="noopener" class="btn btn-primary">{L.pages.booking.fallback}</a>
       </p>
       <p class="booking-phone">{L.pages.booking.phoneAlt} <a href={site.phoneHref}>{site.phone}</a></p>
+      <p class="booking-terms">{L.pages.booking.termsPre} <a href={termsHref}>{L.pages.booking.termsLink}</a>.</p>
     </div>
   </div>
 </section>
@@ -36,5 +38,7 @@ const base = import.meta.env.BASE_URL;
   .booking-box { max-width: 900px; margin: 0 auto; }
   .booking-box iframe { width: 100%; min-height: 640px; border: 0; border-radius: 16px; box-shadow: 0 6px 20px rgba(20,50,80,.06); background: #fff; display: block; }
   .booking-fallback { text-align: center; margin: 24px 0 8px; }
+  .booking-terms { text-align: center; color: var(--muted); font-size: .9rem; margin: 10px 0 0; }
+  .booking-terms a { text-decoration: underline; }
   .booking-phone { text-align: center; color: var(--muted); font-size: .95rem; margin: 0; }
 </style>
